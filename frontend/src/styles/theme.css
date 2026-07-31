@@ -1,0 +1,13 @@
+body{
+
+background:
+
+radial-gradient(circle at top left,#18396d 0%,transparent 45%),
+
+radial-gradient(circle at bottom right,#0f816b 0%,transparent 45%),
+
+#050816;
+
+background-attachment:fixed;
+
+}

@@ -1,0 +1,70 @@
+:root {
+  font-family:
+    Inter,
+    "SF Pro Display",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  color: #f7f5f2;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #0f1218;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  overflow-x: hidden;
+
+  background:
+    radial-gradient(circle at 15% 15%, rgba(37, 99, 235, 0.18), transparent 42%),
+    radial-gradient(circle at 85% 10%, rgba(229, 122, 36, 0.18), transparent 40%),
+    radial-gradient(circle at 50% 100%, rgba(170, 145, 110, 0.12), transparent 55%),
+    linear-gradient(
+      180deg,
+      #15181f 0%,
+      #111419 45%,
+      #0d1015 100%
+    );
+
+  color: #f7f5f2;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}

@@ -1,0 +1,59 @@
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+@keyframes pulseGlow{
+
+0%{
+
+box-shadow:0 0 20px rgba(79,216,255,.12);
+
+}
+
+50%{
+
+box-shadow:0 0 50px rgba(79,216,255,.25);
+
+}
+
+100%{
+
+box-shadow:0 0 20px rgba(79,216,255,.12);
+
+}
+
+}
+
+@keyframes gradientMove{
+
+0%{
+
+background-position:0%;
+
+}
+
+100%{
+
+background-position:100%;
+
+}
+
+}
